@@ -1,6 +1,6 @@
 {
   "_说明": "南初 App 远端配置 · 把这个文件放到 GitHub 仓库根目录，用 Raw 地址填进 App 的 remoteUrl。字段含义见每项 _注释。",
-  "remoteUrl": "",
+  "remoteUrl": "https://cdn.jsdelivr.net/gh/457341620/nanChu@main/remote_config.json",
   "appName": "南初",
   "configVersion": 1,
   "announcement": {
@@ -21,7 +21,7 @@
     "latestVersionName": "3.1.0",
     "minSupportedVersionCode": 1,
     "forceUpdate": false,
-    "downloadUrl": "https://github.com/<你的用户名>/<仓库名>/releases/download/v3.1.0/nanchu-v3.1.0.apk",
+    "downloadUrl": "",
     "releaseNotes": "· 新增投屏\n· 修复若干播放问题",
     "imageUrl": ""
   },
@@ -29,14 +29,30 @@
     "_注释": "「关于南初 → 更新日志」弹窗里按版本列的更新内容。",
     "currentVersion": "3.0.0",
     "entries": [
-      { "version": "3.0.0", "date": "2026-12-22", "notes": ["改名南初", "33 源", "详情页顶部自动播放预告", "播放器横屏全功能"] },
-      { "version": "2.0.0", "date": "2026-12-22", "notes": ["柔光玻璃界面（暗色/亮色）", "片源增至 33 个"] }
+      {
+        "version": "3.0.0",
+        "date": "2026-12-22",
+        "notes": [
+          "改名南初",
+          "33 源",
+          "详情页顶部自动播放预告",
+          "播放器横屏全功能"
+        ]
+      },
+      {
+        "version": "2.0.0",
+        "date": "2026-12-22",
+        "notes": [
+          "柔光玻璃界面（暗色/亮色）",
+          "片源增至 33 个"
+        ]
+      }
     ]
   },
   "contact": {
     "_注释": "「我的 → 联系我们」弹窗：微信群名片。wechatName=群名；wechatImageUrl=群二维码图片地址（可填 https 图片链接，或 data:image/png;base64,... 内嵌）；wechatGroupNote=提示语；email/official 可留空。",
     "wechatName": "南初用户群",
-    "wechatImageUrl": "",
+    "wechatImageUrl": "https://cdn.jsdelivr.net/gh/457341620/nanChu@main/img/wechat-group.png",
     "wechatGroupNote": "打开微信 → 扫一扫 → 加入南初用户群",
     "email": "",
     "official": ""
@@ -51,6 +67,40 @@
     "_注释": "片源顺序与启用。order=菜单里的顺序（对应源 key）；disabled=禁用的 key 列表；defaultKey=默认选中源。改这里可随时调源（热更新）。",
     "defaultKey": "youzi",
     "disabled": [],
-    "order": ["youzi", "shixiong", "huangren", "guazi", "jianpian", "mino", "shandian", "dubo", "rebo", "jpys", "douban", "bubu", "fenzhu", "gulu", "juquan", "juzhi", "pingguo", "taiqi", "zhuiju", "produoduoyingshi", "cms360", "cmsmodou", "cmsjinying", "cmshaohua", "cmshongniu", "cmshuya", "cmswujin", "cmsmodu", "cmszuidaz", "cmshuohu", "cmsniuniu", "cmsyaya", "cmsshand"]
+    "order": [
+      "youzi",
+      "shixiong",
+      "huangren",
+      "guazi",
+      "jianpian",
+      "mino",
+      "shandian",
+      "dubo",
+      "rebo",
+      "jpys",
+      "douban",
+      "bubu",
+      "fenzhu",
+      "gulu",
+      "juquan",
+      "juzhi",
+      "pingguo",
+      "taiqi",
+      "zhuiju",
+      "produoduoyingshi",
+      "cms360",
+      "cmsmodou",
+      "cmsjinying",
+      "cmshaohua",
+      "cmshongniu",
+      "cmshuya",
+      "cmswujin",
+      "cmsmodu",
+      "cmszuidaz",
+      "cmshuohu",
+      "cmsniuniu",
+      "cmsyaya",
+      "cmsshand"
+    ]
   }
 }
